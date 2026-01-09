@@ -1,0 +1,2 @@
+Is the product added to cart: true
+Item total: $29.99

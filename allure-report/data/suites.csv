@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2943","@web Client App login","","2025-12-31","passed","2025-12-31","","ClientAppSplLocators.spec.js","",""
+"","2399","@web Page Object pattern :Shopping cart automation","","2025-12-31","passed","2025-12-31","","ClientAppObject.spec.js","",""
+"","3259","@web Client App login","","2025-12-31","passed","2025-12-31","","ClientApp.spec.js","",""
